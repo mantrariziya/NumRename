@@ -1,0 +1,5 @@
+MantOS NumRename - How to Use
+
+1. Browse Target Folder.
+2. Enter Start Number.
+3. Click Rename Images (two-pass collision safe).
